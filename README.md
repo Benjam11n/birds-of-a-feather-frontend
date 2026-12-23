@@ -71,7 +71,7 @@ The feature set includes fundamental CRUD operations for data manipulation, as w
 
 - Open your terminal or command prompt.
 
-- Use the following command to clone the frontend repository: git clone https://github.com/Benjam11n/Birds-of-a-Feather-frontend
+- Use the following command to clone the frontend repository: git clone https://github.com/Benjam11n/birds-of-a-feather-frontend
 
 - Navigate to the Project Directory.
 
@@ -89,7 +89,7 @@ The feature set includes fundamental CRUD operations for data manipulation, as w
 
 - Use the following command to clone the backend repository:
 
-- git clone https://github.com/Benjam11n/Birds-of-a-Feather-backend
+- git clone https://github.com/Benjam11n/birds-of-a-feather-backend
 
 - Open up the project and create a `.env` file in the root of the project.
 
@@ -173,9 +173,9 @@ Both the frontend and backend are hosted on Digital Ocean. You can access the fr
 
 **Email**: ben.wang9000@gmail.com
 
-Frontend Source Code: [github.com](https://github.com/Benjam11n/Birds-of-a-Feather-frontend)
+Frontend Source Code: [github.com](https://github.com/Benjam11n/birds-of-a-feather-frontend)
 
-Backend Source Code: [github.com](https://github.com/Benjam11n/Birds-of-a-Feather-backend)
+Backend Source Code: [github.com](https://github.com/Benjam11n/birds-of-a-feather-backend)
 
 Website link: [**Birds of a Feather Frontend**](https://birds-of-a-feather-c5xki.ondigitalocean.app)
 
