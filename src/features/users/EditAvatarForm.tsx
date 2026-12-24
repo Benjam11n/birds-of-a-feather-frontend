@@ -51,6 +51,7 @@ function EditAvatarForm() {
     values: z.infer<typeof formSchema>,
     e: React.FormEvent<HTMLFormElement>
   ) => {
+    e.preventDefault();
     if (typeof values.avatarUrl === "undefined") return;
     const newUser: newUserAvatar = {
       ID,

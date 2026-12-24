@@ -30,7 +30,7 @@ export function useCreateReply(parentId: number) {
     },
     onSuccess: () => {
       // display success toast
-      toast.success("Reply successfully updated.");
+      toast.success("Reply successfully created.");
     },
     onSettled: () => {
       queryClient.invalidateQueries({

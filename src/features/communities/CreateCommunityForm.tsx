@@ -95,6 +95,7 @@ export default function CreateCommunityForm() {
     values: z.infer<typeof formSchema>,
     e: FormEvent<HTMLFormElement>
   ) => {
+    e.preventDefault();
     const currentDate = new Date();
     const newCommunity: newCommunity = {
       title: values.title,

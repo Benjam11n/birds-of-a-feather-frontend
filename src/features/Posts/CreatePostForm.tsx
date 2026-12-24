@@ -120,6 +120,7 @@ export default function CreatePostForm({
     values: z.infer<typeof formSchema>,
     e: React.FormEvent<HTMLFormElement>
   ) => {
+    e.preventDefault();
     const currentDate = new Date();
     const newPost: newPost = {
       title: values.title,

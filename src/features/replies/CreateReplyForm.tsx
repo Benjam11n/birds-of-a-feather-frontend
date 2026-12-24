@@ -66,6 +66,7 @@ export default function CreateReplyForm({ postId }: { postId: number }) {
     values: z.infer<typeof formSchema>,
     e: React.FormEvent<HTMLFormElement>
   ) => {
+    e.preventDefault();
     const newReply: newReply = {
       content: values.content,
       parentId: postId,

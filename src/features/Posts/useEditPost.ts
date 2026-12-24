@@ -43,9 +43,12 @@ export function useEditPost() {
       // display success toast
       toast.success("Post successfully updated.");
     },
-    onSettled: () => {
+    onSettled: (_, __, { id }) => {
       queryClient.invalidateQueries({
         queryKey: queryKey,
+      });
+      queryClient.invalidateQueries({
+        queryKey: ["post", id],
       });
     },
   });

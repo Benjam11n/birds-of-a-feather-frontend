@@ -66,7 +66,7 @@ function ReplyRow({ reply }: { reply: reply }) {
     useUpdateReplyVote(replyId);
   const { deleteReplyVote, status: deleteReplyStatus } =
     useDeleteReplyVote(replyId);
-  const replyCreator = users?.find((user: users) => (user.ID = reply.userId));
+  const replyCreator = users?.find((user: users) => user.ID === reply.userId);
   const isLiking: boolean = likingStatus === "pending";
   const isEditing: boolean = editingStatus === "pending";
   const isDeleting: boolean = status === "pending";
